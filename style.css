@@ -1,0 +1,115 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #e1e9ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.card {
+    width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.banner {
+    width: 100%;
+    height: 150px;
+    background-color: #3829e0;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content {
+    padding: 25px;
+    text-align: center;
+}
+
+h2 {
+    color: #18294d;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #7c849b;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.plan {
+    display: flex;
+    align-items: center;
+    background-color: #f6f7fc;
+    padding: 12px;
+    border-radius: 10px;
+    gap: 10px;
+}
+
+.music-icon {
+    width: 35px;
+    height: 35px;
+    background-color: #e1e7fa;
+    color: #6575b9;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.plan-info {
+    flex: 1;
+    text-align: left;
+}
+
+.plan-info h4 {
+    color: #18294d;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.plan-info p {
+    color: #7c849b;
+    font-size: 11px;
+}
+
+.plan a {
+    color: #3829e0;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.payment-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #3829e0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cancel {
+    color: #7c849b;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 20px;
+}
